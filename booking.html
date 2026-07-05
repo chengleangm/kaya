@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Class | Kaya Pilates Studio</title>
+  <meta name="description" content="Try the Kaya Pilates Studio booking demo — select a location, class, trainer, and time to preview the booking experience." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Kaya <span>Pilates Studio</span></a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="why-pilates.html" class="nav-link">Why Pilates</a></li>
+          <li><a href="classes.html" class="nav-link">Classes</a></li>
+          <li><a href="locations.html" class="nav-link">Locations</a></li>
+          <li><a href="academy.html" class="nav-link">Academy</a></li>
+          <li><a href="booking.html" class="nav-link active">Booking</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="booking.html" class="btn btn-primary header-cta">Book a Class</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ PAGE BANNER ============ -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Try It Now</p>
+        <h1>Booking System Demo</h1>
+        <p class="section-sub">A preview of what a real online booking experience could feel like. (Demo only — no payment or backend.)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING SYSTEM DEMO ============ -->
+  <section class="booking">
+    <div class="container">
+      <div class="booking-card reveal">
+        <form id="booking-form" class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-name">Name</label>
+              <input type="text" id="booking-name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="booking-phone">Phone / Telegram</label>
+              <input type="text" id="booking-phone" placeholder="+855 ..." required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-location">Location</label>
+              <select id="booking-location" required>
+                <option value="" disabled selected>Select a location</option>
+                <option value="Siem Reap">Siem Reap</option>
+                <option value="Phnom Penh">Phnom Penh (Coming Soon)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="booking-class">Class Type</label>
+              <select id="booking-class" required>
+                <option value="" disabled selected>Select a class</option>
+                <option value="Private Pilates Session">Private Pilates Session</option>
+                <option value="Small Group Reformer Class">Small Group Reformer Class</option>
+                <option value="Beginner Pilates Foundation">Beginner Pilates Foundation</option>
+                <option value="Posture & Core Program">Posture &amp; Core Program</option>
+                <option value="Traveler Wellness Session">Traveler Wellness Session</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-trainer">Trainer</label>
+              <select id="booking-trainer" required>
+                <option value="" disabled selected>Select a trainer</option>
+                <option value="Kaya (Founder)">Kaya (Founder)</option>
+                <option value="Sophea">Sophea</option>
+                <option value="Dara">Dara</option>
+                <option value="Any Available Trainer">Any Available Trainer</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="booking-time">Preferred Time</label>
+              <select id="booking-time" required>
+                <option value="" disabled selected>Select a time</option>
+                <option value="7:00 AM">7:00 AM</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-message">Message</label>
+            <textarea id="booking-message" rows="3" placeholder="Anything else we should know?"></textarea>
+          </div>
+
+          <div class="booking-summary" id="booking-summary">
+            <h4>Booking Summary</h4>
+            <p><strong>Name:</strong> <span id="summary-name">—</span></p>
+            <p><strong>Phone / Telegram:</strong> <span id="summary-phone">—</span></p>
+            <p><strong>Location:</strong> <span id="summary-location">—</span></p>
+            <p><strong>Class:</strong> <span id="summary-class">—</span></p>
+            <p><strong>Trainer:</strong> <span id="summary-trainer">—</span></p>
+            <p><strong>Time:</strong> <span id="summary-time">—</span></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Confirm Demo Booking</button>
+
+          <div class="booking-success" id="booking-success">
+            Your demo booking has been received. Our team will contact you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="logo footer-logo">Kaya <span>Pilates Studio</span></p>
+        <p>Siem Reap, Cambodia</p>
+        <p>Soon in Phnom Penh</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="why-pilates.html">Why Pilates</a>
+        <a href="classes.html">Classes</a>
+        <a href="locations.html">Locations</a>
+        <a href="academy.html">Academy</a>
+        <a href="booking.html">Booking</a>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Kaya Pilates Studio. All rights reserved. Demo website.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+  <script src="booking.js"></script>
+</body>
+</html>
